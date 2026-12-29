@@ -1,0 +1,10 @@
+hub_id,hub_name,city,state,network_region,daily_sorting_capacity,storage_capacity_parcels,planned_agent_count
+H001,Pune East,Pune,Maharashtra,Maharashtra Network,170,340,8
+H002,Pune West,Pune,Maharashtra,Maharashtra Network,100,210,5
+H003,Mumbai Central,Mumbai,Maharashtra,Maharashtra Network,175,360,8
+H004,Navi Mumbai,Navi Mumbai,Maharashtra,Maharashtra Network,125,260,6
+H005,Nashik,Nashik,Maharashtra,Maharashtra Network,95,200,4
+H006,Nagpur,Nagpur,Maharashtra,Maharashtra Network,110,220,5
+H007,Solapur,Solapur,Maharashtra,Maharashtra Network,78,160,4
+H008,Chhatrapati Sambhajinagar,Chhatrapati Sambhajinagar,Maharashtra,Maharashtra Network,88,180,4
+H009,Kolhapur,Kolhapur,Maharashtra,Maharashtra Network,65,135,3
